@@ -1,0 +1,27 @@
+# Build outputs
+/out/*
+!/out/README.md
+/artifacts/
+/downloads/*
+!/downloads/README.md
+/cache/
+/tmp/
+
+# QEMU runtime outputs
+/run/
+/logs/
+
+# Editor and OS files
+/.vscode/
+/.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Shell helpers
+*.log

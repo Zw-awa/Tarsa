@@ -10,3 +10,13 @@ Expected future responsibilities:
 - log collection helpers
 
 Core build behavior should remain understandable even without excessive helper sprawl.
+
+## Environment check
+
+From the repository root, run:
+
+```sh
+sh scripts/check-env.sh
+```
+
+The check reports the commands required for the first `QEMU ARM64` build.

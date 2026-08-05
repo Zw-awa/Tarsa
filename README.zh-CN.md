@@ -1,5 +1,7 @@
 # Tarsa
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Status: Early Stage](https://img.shields.io/badge/Status-Early%20Stage-orange)
 ![Target: ARM64](https://img.shields.io/badge/Target-ARM64-0f766e)

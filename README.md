@@ -1,5 +1,7 @@
 # Tarsa
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Status: Early Stage](https://img.shields.io/badge/Status-Early%20Stage-orange)
 ![Target: ARM64](https://img.shields.io/badge/Target-ARM64-0f766e)
@@ -12,15 +14,21 @@ It follows a Linux From Scratch mindset: build the core system from source, keep
 
 ## Table of Contents
 
-- [Quick Start](#quick-start)
-- [Why Tarsa Exists](#why-tarsa-exists)
-- [Design Philosophy](#design-philosophy)
-- [Architecture](#architecture)
-- [Feature Support](#feature-support)
-- [Usage](#usage)
-- [System Requirements](#system-requirements)
-- [FAQ](#faq)
-- [License](#license)
+- [Tarsa](#tarsa)
+  - [Table of Contents](#table-of-contents)
+  - [Quick Start](#quick-start)
+  - [Why Tarsa Exists](#why-tarsa-exists)
+  - [Design Philosophy](#design-philosophy)
+  - [Architecture](#architecture)
+  - [Feature Support](#feature-support)
+  - [Usage](#usage)
+  - [System Requirements](#system-requirements)
+  - [FAQ](#faq)
+    - [Is Tarsa a Linux distribution?](#is-tarsa-a-linux-distribution)
+    - [Can I boot Tarsa today?](#can-i-boot-tarsa-today)
+    - [Why is QEMU the first target?](#why-is-qemu-the-first-target)
+    - [Does Tarsa target real hardware?](#does-tarsa-target-real-hardware)
+  - [License](#license)
 
 ## Quick Start
 
